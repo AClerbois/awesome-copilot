@@ -194,7 +194,7 @@ const recommendedCards = [
     labels: [] as string[],
     title: "Workshop",
     description:
-      "Prefer to learn by building? Work through Hands-on with GitHub Copilot's agents — a hands-on workshop with four harnesses (VS Code, Copilot CLI, Copilot app, and cloud agent) built around a shared Tailspin Toys backlog.",
+      "Prefer to learn by building? Explore the GitHub Copilot workshops — guided First steps tours, plus real-world development workshops built around a shared Tailspin Toys backlog.",
   },
 ];
 
